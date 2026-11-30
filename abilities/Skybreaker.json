@@ -14,7 +14,7 @@
 			26
 		],
 		"damage_type": "physical",
-		"effect_per_stack": "arendeth_baromancy_Arendeth_wind_shear",
+		"effect_per_stack": "arendeth_baromancy_shear",
 		"magic_power_damage": 1.350000023841858,
 		"resistance": -5,
 		"vulnerable": 2

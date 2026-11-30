@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 4
 	},
-	"description": "A thin pressure blade. Deals ::damage ::damage_type damage, inflicts 1 stack of bleed per damage, and applies Momentum and Shear.",
+	"description": "A thin pressure blade. Deals ::damage ::damage_type damage, inflicts 1 stack of bleed per 5 damage, and applies Momentum and Shear.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [
@@ -15,8 +15,7 @@
 		],
 		"damage_type": "physical",
 		"magic_power_damage": 1.0,
-		"bleed_per_damage": 1.0,
-		"stacker": "arendeth_baromancy_Arendeth_wind_shear",
+		"bleed_per_damage": 0.2,
 		"stacker_count": 1
 	},
 	"id": "arendeth_baromancy_air_slice",
@@ -28,5 +27,8 @@
 		"offensive": 2,
 		"utility": 2
 	},
-	"target": "health"
+	"target": "health",
+	"effects_keys": {
+		"stacker": "arendeth_baromancy_shear"
+	}
 }

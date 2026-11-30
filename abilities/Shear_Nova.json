@@ -6,12 +6,12 @@
 		"health": 0,
 		"stamina": 7
 	},
-	"description": "Explode outward as a shear ring. Deals ::damage ::damage_type in ::aoe_range tiles, 1 stack of bleed per damage, knocks back ::knockback, and applies Shear. Applies 2 more damage per stack of shear and avoids damaging party members.",
+	"description": "Explode outward as a shear ring. Deals ::damage ::damage_type in ::aoe_range tiles, 1 stack of bleed per 5 damage, knocks back ::knockback, and applies Shear. Applies 2 more damage per stack of shear and avoids damaging party members.",
 	"duration": 3.0,
 	"effects": {
 		"aoe_range": 3,
 		"aoe_shape": 1,
-		"bleed_per_damage": 1.0,
+		"bleed_per_damage": 0.2,
 		"damage": [
 			6,
 			12
@@ -22,7 +22,6 @@
 		"knockback": 2,
 		"knockback_damage_percent": 25.0,
 		"magic_power_damage": 1.100000023841858,
-		"stacker": "arendeth_baromancy_shear",
 		"stacker_count": 2
 	},
 	"id": "arendeth_baromancy_form_shear_nova",
@@ -34,5 +33,8 @@
 		"offensive": 2,
 		"utility": 1
 	},
-	"target": "aoe_self"
+	"target": "aoe_self",
+	"effects_keys": {
+		"stacker": "arendeth_baromancy_shear"
+	}
 }

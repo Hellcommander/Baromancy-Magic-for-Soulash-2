@@ -45,7 +45,7 @@
 				"name": "glyph32",
 				"tiles": [
 					16,
-					1
+					3
 				],
 				"file": "assets/glyphs.png"
 			},
@@ -56,6 +56,75 @@
 					1
 				],
 				"file": "assets/items.png"
+			}
+		]
+	},
+	"sounds": {
+		"combat": [
+			{
+				"id": "arendeth_baromancy_air_slice",
+				"name": "Air Slice",
+				"file": "assets/sfx/air_slice.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_become_living_gale",
+				"name": "Become Living Gale",
+				"file": "assets/sfx/become_living_gale.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_cyclone_grip",
+				"name": "Cyclone Grip",
+				"file": "assets/sfx/cyclone_grip.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_draft_step",
+				"name": "Draft Step",
+				"file": "assets/sfx/draft_step.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_eye_of_the_storm",
+				"name": "Eye of the Storm",
+				"file": "assets/sfx/eye_of_the_storm.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_gust_push",
+				"name": "Gust Push",
+				"file": "assets/sfx/gust_push.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_mini_tornado",
+				"name": "Mini Tornado",
+				"file": "assets/sfx/mini_tornado.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_needling_winds",
+				"name": "Needling Winds",
+				"file": "assets/sfx/needling_winds.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_shear_nova",
+				"name": "Shear Nova",
+				"file": "assets/sfx/shear_nova.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_skybreaker",
+				"name": "Skybreaker",
+				"file": "assets/sfx/skybreaker.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_slipstream",
+				"name": "Slipstream",
+				"file": "assets/sfx/slipstream.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_summon_air_elemental",
+				"name": "Summon Air Elemental",
+				"file": "assets/sfx/summon_air_elemental.ogg"
+			},
+			{
+				"id": "arendeth_baromancy_summon_storm_elemental",
+				"name": "Summon Storm Elemental",
+				"file": "assets/sfx/summon_storm_elemental.ogg"
 			}
 		]
 	}

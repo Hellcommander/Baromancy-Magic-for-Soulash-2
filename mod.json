@@ -1,7 +1,7 @@
 {
 	"author": "Arendeth",
 	"id": "arendeth_baromancy",
-	"description": "Baromancy: enemy Momentum and Shear stacks, wall knockback, storm cells, Gale Reach. Become Living Gale replaces your skills with a unique wind-body kit.",
+	"description": "Baromancy: enemy Momentum and Shear stacks, wall knockback, storm cells, Gale Reach. Become Living Gale replaces your skills with a unique wind-body kit.\n\nImplemented with the aid of AI tools.\n\nSound effects created with NOISE ALCHEMY - NOISEALCHEMY.COM",
 	"game_required": "0.10.0",
 	"icon": "icon.png",
 	"mods_required": [

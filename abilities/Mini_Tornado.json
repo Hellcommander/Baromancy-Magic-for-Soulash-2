@@ -17,12 +17,12 @@
 		],
 		"damage_type": "physical",
 		"magic_power_damage": 0.800000011920929,
-		"stacker": "arendeth_baromancy_Arendeth_wind_shear",
 		"stacker_count": 1,
 		"summon_count": 7
 	},
 	"effects_keys": {
-		"summon": "arendeth_baromancy_shear_cell"
+		"summon": "arendeth_baromancy_shear_cell",
+		"stacker": "arendeth_baromancy_shear"
 	},
 	"id": "arendeth_baromancy_mini_tornado",
 	"image": 12,

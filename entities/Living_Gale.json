@@ -132,8 +132,8 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 2
+				"delay": 180,
+				"index": 20
 			},
 			{
 				"color": [
@@ -141,8 +141,8 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 3
+				"delay": 180,
+				"index": 21
 			},
 			{
 				"color": [
@@ -150,8 +150,8 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 3
+				"delay": 180,
+				"index": 22
 			},
 			{
 				"color": [
@@ -159,11 +159,11 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 3
+				"delay": 180,
+				"index": 23
 			}
 		],
-		"random_frame_start": false
+		"random_frame_start": true
 	},
 	"health": 400,
 	"humanoid": {

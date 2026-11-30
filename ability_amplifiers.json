@@ -183,7 +183,7 @@
 		"id": "arendeth_baromancy_pierce_winds",
 		"name": "Pierce Winds",
 		"type": "offensive",
-		"image": 4,
+		"image": 15,
 		"bonuses": [
 			{
 				"effect": "pierce",

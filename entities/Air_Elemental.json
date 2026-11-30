@@ -62,11 +62,38 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 0
+				"delay": 180,
+				"index": 16
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 180,
+				"index": 17
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 180,
+				"index": 18
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 180,
+				"index": 19
 			}
 		],
-		"random_frame_start": false
+		"random_frame_start": true
 	},
 	"health": 260,
 	"id": "arendeth_baromancy_air_elemental",

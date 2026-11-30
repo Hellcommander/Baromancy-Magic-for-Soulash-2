@@ -14,7 +14,7 @@
 			"entities": [
 				{
 					"daily": 0.2,
-					"id": "2006"
+					"id": "arendeth_baromancy_book_of_baromancy"
 				}
 			],
 			"takes": "craftable"
@@ -26,6 +26,8 @@
 		6
 	],
 	"allow_player": true,
+	"min_area": 30,
+	"group": "military",
 	"type": "military",
 	"occupation_per_race": {
 		"2": "arendeth_baromancy_Shear_Savant",

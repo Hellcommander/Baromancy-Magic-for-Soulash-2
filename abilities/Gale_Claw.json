@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 3
 	},
-	"description": "Your wind-body rakes the target. Deals ::damage ::damage_type, inflicts 2 stacks of bleed per damage, knocks back ::knockback tile, and applies Shear.",
+	"description": "Your wind-body rakes the target. Deals ::damage ::damage_type, inflicts 1 stack of bleed per 3 damage, knocks back ::knockback tile, and applies Shear.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [
@@ -16,7 +16,7 @@
 		"damage_type": "physical",
 		"magic_power_damage": 1.0,
 		"knockback": 2,
-		"bleed_per_damage": 2.0
+		"bleed_per_damage": 0.3
 	},
 	"id": "arendeth_baromancy_form_gale_claw",
 	"image": 5,

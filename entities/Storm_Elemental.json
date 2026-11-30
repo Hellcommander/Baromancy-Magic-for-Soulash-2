@@ -1,6 +1,6 @@
 {
 	"ability_user": [
-		"18",
+		"core_2_Lightning",
 		"61"
 	],
 	"artificial_intelligence": {
@@ -49,11 +49,38 @@
 					255,
 					255
 				],
-				"delay": 0,
-				"index": 7
+				"delay": 180,
+				"index": 30
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 180,
+				"index": 31
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 180,
+				"index": 32
+			},
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 180,
+				"index": 33
 			}
 		],
-		"random_frame_start": false
+		"random_frame_start": true
 	},
 	"health": 400,
 	"id": "arendeth_baromancy_storm_elemental",

@@ -6,14 +6,14 @@
 		"health": 0,
 		"stamina": 8
 	},
-	"description": "A high-speed pressure needle. Deals ::damage ::damage_type piecing through foes while applying 1 stack of bleed per damage . ",
+	"description": "A high-speed pressure needle. Deals ::damage ::damage_type piecing through foes while applying 1 stack of bleed per 5 damage.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [
 			6,
 			11
 		],
-		"bleed_per_damage": 1.0,
+		"bleed_per_damage": 0.2,
 		"damage_type": "physical",
 		"effect_per_stack": "arendeth_baromancy_momentum",
 		"magic_power_damage": 1.149999976158142,

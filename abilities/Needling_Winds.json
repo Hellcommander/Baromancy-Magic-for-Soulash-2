@@ -16,7 +16,6 @@
 		],
 		"damage_type": "physical",
 		"magic_power_damage": 1.0499999523162842,
-		"stacker": "arendeth_baromancy_Arendeth_wind_shear",
 		"stacker_count": 1
 	},
 	"id": "arendeth_baromancy_form_needling_winds",
@@ -28,5 +27,8 @@
 		"offensive": 2,
 		"utility": 1
 	},
-	"target": "cone"
+	"target": "cone",
+	"effects_keys": {
+		"stacker": "arendeth_baromancy_shear"
+	}
 }
