@@ -2,6 +2,11 @@
 
 ## Unreleased (2026-11-14)
 
+### Fixed (2026-12-05, found by a scan of effect names against the 0.10.7 game; not yet tested in game)
+- Aerodynamic Flow's attacks now really build Momentum (the row used an effect name the game does not have).
+- Optional Soulash Extender support (needs the Triggers and Variants plugins in Mode=active): Turbulence Field slows the target you attack, Pressure Pulse knocks it back 1 tile, Shear Reflex puts Shear on an attacker you dodge, and Shear Barrier puts Shear on an enemy that damages you. The plain game has no effect for any of these, so without the extender they still do nothing. Not yet tested in game.
+- (2026-12-06) With the extender, turning Turbulence Field, Pressure Pulse, Shear Reflex or Shear Barrier off on the Skills screen (right mouse button, game 0.10.7) now also stops its extender effect.
+
 ### Added
 - Custom sound effects for 13 abilities (Stable Audio, built from Noise Alchemy / Dark Fantasy Studio reference sounds; credit in the mod description). Mod combat sounds are new to Soulash 2, so please report any ability that plays no sound.
 - Rare site Howling Barrens with a recruitable Shear Savant.

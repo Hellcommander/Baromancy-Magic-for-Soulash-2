@@ -1,0 +1,18 @@
+{
+	"id": "arendeth_baromancy_pressure_pulse_knockback",
+	"name": "Pressure Pulse",
+	"description": "Pressure Pulse: knocks the target back ::knockback tile.",
+	"effects": {
+		"knockback": 1
+	},
+	"duration": 0.0,
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"cast_time": 0.0,
+	"cooldown": 0.0,
+	"range": 1,
+	"target": "health",
+	"image": 1
+}

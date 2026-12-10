@@ -1,0 +1,138 @@
+{
+	"spec": 1,
+	"mod": "arendeth_baromancy",
+	"requires": [
+		"delay",
+		"holder_tag",
+		"on_damaged",
+		"on_dodge",
+		"passive_enabled",
+		"skill_level"
+	],
+	"triggers": [
+		{
+			"id": "turbulence_field_slow",
+			"on": {
+				"attack": true
+			},
+			"when": {
+				"all": [
+					{
+						"holder_tag": "Player"
+					},
+					{
+						"skill_level": {
+							"skill": "arendeth_baromancy",
+							"min": 23
+						}
+					},
+					{
+						"passive_enabled": "arendeth_baromancy_turbulence_field"
+					}
+				]
+			},
+			"do": {
+				"delay": 0,
+				"do": {
+					"cast": {
+						"spell": "arendeth_baromancy_turbulence_slow"
+					}
+				}
+			},
+			"note": "Turbulence Field (milestone 23): its slow_on_hit row is not a game passive effect, so the extender slows the attacked target by 0.1 turn for 2 turns."
+		},
+		{
+			"id": "pressure_pulse_knockback",
+			"on": {
+				"attack": true
+			},
+			"when": {
+				"all": [
+					{
+						"holder_tag": "Player"
+					},
+					{
+						"skill_level": {
+							"skill": "arendeth_baromancy",
+							"min": 29
+						}
+					},
+					{
+						"passive_enabled": "arendeth_baromancy_pressure_pulse"
+					}
+				]
+			},
+			"do": {
+				"delay": 0,
+				"do": {
+					"cast": {
+						"spell": "arendeth_baromancy_pressure_pulse_knockback"
+					}
+				}
+			},
+			"note": "Pressure Pulse (milestone 29): its on_hit_knockback row is not a game passive effect; the extender knocks the attacked target back 1 tile."
+		},
+		{
+			"id": "shear_reflex_dodge",
+			"on": {
+				"dodge": true
+			},
+			"when": {
+				"all": [
+					{
+						"holder_tag": "Player"
+					},
+					{
+						"skill_level": {
+							"skill": "arendeth_baromancy",
+							"min": 26
+						}
+					},
+					{
+						"passive_enabled": "arendeth_baromancy_shear_reflex"
+					}
+				]
+			},
+			"do": {
+				"delay": 0,
+				"do": {
+					"cast": {
+						"spell": "arendeth_baromancy_shear_mark"
+					}
+				}
+			},
+			"note": "Shear Reflex (milestone 26): its on_dodge_apply_stack row is not a game passive effect; dodging puts 1 Shear stack on the attacker."
+		},
+		{
+			"id": "shear_barrier_hit",
+			"on": {
+				"damaged": true
+			},
+			"when": {
+				"all": [
+					{
+						"holder_tag": "Player"
+					},
+					{
+						"skill_level": {
+							"skill": "arendeth_baromancy",
+							"min": 32
+						}
+					},
+					{
+						"passive_enabled": "arendeth_baromancy_shear_barrier"
+					}
+				]
+			},
+			"do": {
+				"delay": 0,
+				"do": {
+					"cast": {
+						"spell": "arendeth_baromancy_shear_mark"
+					}
+				}
+			},
+			"note": "Shear Barrier (milestone 32): its on_hit_apply_stack row is not a game passive effect; an enemy that damages you gets 1 Shear stack."
+		}
+	]
+}

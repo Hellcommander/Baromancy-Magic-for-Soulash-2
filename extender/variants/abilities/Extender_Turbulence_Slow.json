@@ -1,0 +1,18 @@
+{
+	"id": "arendeth_baromancy_turbulence_slow",
+	"name": "Turbulence",
+	"description": "Turbulence Field: the target moves 0.1 turn slower for ::duration turns.",
+	"effects": {
+		"movement_speed": 0.1
+	},
+	"duration": 2.0,
+	"cost": {
+		"health": 0,
+		"stamina": 0
+	},
+	"cast_time": 0.0,
+	"cooldown": 0.0,
+	"range": 1,
+	"target": "health",
+	"image": 1
+}

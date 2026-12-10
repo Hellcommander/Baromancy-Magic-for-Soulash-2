@@ -46,7 +46,7 @@
 				"value": -1.0
 			},
 			{
-				"effect": "on_attack_apply_stack",
+				"effect": "on_attack_stack",
 				"value": "arendeth_baromancy_momentum"
 			}
 		],
