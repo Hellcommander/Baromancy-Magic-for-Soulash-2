@@ -1,0 +1,16 @@
+{
+	"abilities": {
+		"arendeth_baromancy_skybreaker": {
+			"effect_per_stack": {
+				"secondary_value": "bleed",
+				"third_value": 2
+			}
+		},
+		"arendeth_baromancy_wind_lance": {
+			"effect_per_stack": {
+				"secondary_value": "damage_bonus_percent",
+				"third_value": 0.05
+			}
+		}
+	}
+}
