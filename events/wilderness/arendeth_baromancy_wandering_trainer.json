@@ -1,0 +1,94 @@
+{
+    "id": "arendeth_baromancy_wandering_trainer",
+    "name": "Lessons in the High Winds",
+    "category": "wilderness",
+    "flavor": "A traveling Shear Savant is offering Baromancy instruction in this region. A Windroad Outfitter has brought gear and supplies for students.",
+    "icon": 0,
+    "small_icon": 0,
+    "rarity": "uncommon",
+    "trigger": {
+        "base_probability": 0.04
+    },
+    "duration": {
+        "type": "temporary",
+        "days": [
+            15,
+            30
+        ]
+    },
+    "max_per_region": 1,
+    "restrict_biomes": [
+        "hills",
+        "low_mountain"
+    ],
+    "effects": [
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_baromancy_event_trainer",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": []
+        },
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_baromancy_event_merchant",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": [],
+            "trade_list": [
+                {
+                    "id": "347",
+                    "amount": 2
+                },
+                {
+                    "id": "803",
+                    "amount": 2
+                },
+                {
+                    "id": "346",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_baromancy_training_primer",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_baromancy_practice_kit",
+                    "amount": 2
+                },
+                {
+                    "id": "35",
+                    "amount": 3
+                },
+                {
+                    "id": "828",
+                    "amount": 2
+                },
+                {
+                    "id": "core_2_Sling",
+                    "amount": 1
+                },
+                {
+                    "id": "585",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_baromancy_book_of_baromancy",
+                    "amount": 1
+                },
+                {
+                    "id": "56",
+                    "amount": 1
+                }
+            ]
+        }
+    ],
+    "history_events": {
+        "begin": "A traveling Shear Savant has arrived to teach air pressure and the force of the wind.",
+        "end": "The traveling Shear Savant has moved on The traveling merchant has also moved on."
+    }
+}
