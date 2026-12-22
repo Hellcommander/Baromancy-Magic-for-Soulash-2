@@ -1,0 +1,16 @@
+{
+	"id": "arendeth_baromancy_momentum_surge",
+	"name": "Momentum Surge",
+	"requirements": {
+		"milestones": [],
+		"skill": 39
+	},
+	"rewards": [
+		{
+			"passive": "arendeth_baromancy_momentum_surge"
+		}
+	],
+	"skill_id": "arendeth_baromancy",
+	"steps": [],
+	"steps_type": 0
+}

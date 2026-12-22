@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 5
 	},
-	"description": "A vacuum in your chest yanks the target 3 tiles into you. Deals ::damage ::damage_type and applies Shear.",
+	"description": "Pulls the target 3 tiles toward you, deals ::damage ::damage_type damage, and applies 1 Shear stack. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [

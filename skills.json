@@ -3,7 +3,7 @@
 		"id": "arendeth_baromancy",
 		"name": "Baromancy",
 		"image": 0,
-		"description": "Warp pressure gradients in the air  -  force, not an element. Physical cuts, knockbacks, and dashes. Apply Momentum and Shear to foes. Socket Unleash Momentum and Collapse Shear. Bind an Air Elemental, or become one. A Storm Elemental is the capstone summon.\n\nTrain at a Gale Collegium, by using abilities, or by walking.\n\nEvery level from 11 onward grants +1 statistic.\n\nLevel 30 grants Baromancy Mastery (+10% all attributes; stacks with other combat-branch masteries).",
+		"description": "Control air pressure to cut, push, and pull enemies. Your spells can apply two stacking debuffs.\n\nShear slows movement. Each stack adds 0.025 turns per move for 4 turns, up to 5 stacks. Socket Collapse Shear to add Bleed based on the target's Shear stacks.\n\nMomentum makes targets take 5% more collision damage per stack when an ability knocks them into an obstacle, up to 30% at 6 stacks. Lasts 8 turns. The collision bonus requires the Soulash Extender's MagicScaling plugin in active mode. Socket Unleash Momentum to deal more damage to targets with Momentum.\n\nSummon an Air Elemental, become a Living Gale, or call a Storm Elemental.\n\nTrain at a Gale Collegium, by using abilities, or by walking.\n\nEvery level from 11 onward grants +1 statistic.\n\nLevel 30 grants Baromancy Mastery (+10% all attributes; stacks with other combat-branch masteries).\n\nCraft Baromancy Primer at Adventuring 1 to raise your potential. Craft Baromancy Practice Kit at Adventuring 2 to perform a skill drill.",
 		"combat_skill": true,
 		"exp_sources": [
 			{

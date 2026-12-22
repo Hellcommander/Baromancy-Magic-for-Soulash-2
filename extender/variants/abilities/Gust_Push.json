@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 5
 	},
-	"description": "Slam a pressure front into the target. Deals ::damage ::damage_type, knocks back ::knockback tiles (bonus damage if they hit a wall or body), and applies Shear. Knockback collision damage scales with Magic Power.",
+	"description": "Deals ::damage ::damage_type damage and knocks the target back ::knockback tiles. Hitting a wall or another creature deals collision damage. Knockback collision damage scales with Magic Power.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [

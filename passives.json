@@ -50,7 +50,7 @@
 				"value": "arendeth_baromancy_momentum"
 			}
 		],
-		"description": "You move 0.1 turn quicker and spend 1 less stamina per step. Your attacks build Momentum on the target."
+		"description": "Your moves take 0.1 turns less and cost 1 less stamina. Your attacks apply Momentum for 8 turns. With MagicScaling active, each stack adds 5% to the target's knockback collision damage, up to 30%."
 	},
 	{
 		"id": "arendeth_baromancy_stormborn_reflexes",
@@ -107,7 +107,7 @@
 				"value": 0.1
 			}
 		],
-		"description": "Your hits slow the target by 0.1 turn."
+		"description": "With the Soulash Extender, attacking makes the target take 0.1 turns longer per move for 2 turns."
 	},
 	{
 		"id": "arendeth_baromancy_shear_reflex",
@@ -123,7 +123,7 @@
 				"value": "arendeth_baromancy_shear"
 			}
 		],
-		"description": "+5% dodge. Dodging an attack puts a Shear stack on the attacker."
+		"description": "+5% dodge. With the Soulash Extender, dodging applies 1 Shear stack to the attacker, increasing its move time by 0.025 turns for 4 turns."
 	},
 	{
 		"id": "arendeth_baromancy_pressure_pulse",
@@ -135,7 +135,7 @@
 				"value": 1
 			}
 		],
-		"description": "Your hits knock the target back 1 tile."
+		"description": "With the Soulash Extender, attacking knocks the target back 1 tile."
 	},
 	{
 		"id": "arendeth_baromancy_gale_instinct",
@@ -163,7 +163,7 @@
 				"value": "arendeth_baromancy_shear"
 			}
 		],
-		"description": "Reduces damage you take by 5%. Enemies that hit you gain a Shear stack."
+		"description": "Reduces incoming damage by 5%. With the Soulash Extender, taking damage applies 1 Shear stack to the attacker, increasing its move time by 0.025 turns for 4 turns."
 	},
 	{
 		"id": "arendeth_baromancy_cyclone_heart",
@@ -205,7 +205,7 @@
 				"third_value": 0.02
 			}
 		],
-		"description": "Every Shear stack on a target adds 2% damage to your hits."
+		"description": "Your hits deal 2% more damage per Shear stack on the target. Shear slows the target's movement and stacks up to 5 times."
 	},
 	{
 		"id": "arendeth_baromancy_momentum_surge",

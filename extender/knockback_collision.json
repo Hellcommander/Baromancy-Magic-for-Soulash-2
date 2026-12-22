@@ -1,0 +1,6 @@
+{
+	"spec": 1,
+	"stacker": "arendeth_baromancy_momentum",
+	"bonus_per_stack": 0.05,
+	"max_stacks": 6
+}

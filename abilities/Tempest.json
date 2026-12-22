@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 14
 	},
-	"description": "A wide pressure collapse. Deals ::damage ::damage_type in a large radius, applies Shear, and fear (foes break and run).",
+	"description": "Deals ::damage ::damage_type damage within ::aoe_range tiles, makes foes flee in fear, and applies 2 Shear stacks. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
 	"duration": 0.0,
 	"effects": {
 		"aoe_range": 3,

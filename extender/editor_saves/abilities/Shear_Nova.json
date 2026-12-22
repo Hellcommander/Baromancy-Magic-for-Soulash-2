@@ -1,0 +1,41 @@
+{
+	"animation": "arendeth_baromancy_tempest",
+	"cast_time": 0.6000000238418579,
+	"cooldown": 8.0,
+	"cost": {
+		"health": 0,
+		"stamina": 7
+	},
+	"description": "Deals ::damage ::damage_type damage within ::aoe_range tiles, inflicts 1 Bleed per 5 damage, knocks foes back ::knockback tiles, and applies 2 Shear stacks. Deals bonus damage based on the target's Shear stacks and spares party members. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks. Knockback collision damage scales with Magic Power.",
+	"duration": 3.0,
+	"effects": {
+		"aoe_range": 3,
+		"aoe_shape": 1,
+		"bleed_per_damage": 0.2,
+		"damage": [
+			6,
+			12
+		],
+		"damage_per_stacks": 1,
+		"damage_type": "physical",
+		"ignore_party": 1,
+		"knockback": 2,
+		"knockback_damage_percent": 25.0,
+		"magic_power_damage": 1.100000023841858,
+		"stacker_count": 2,
+		"knockback_magic": 1
+	},
+	"id": "arendeth_baromancy_form_shear_nova",
+	"image": 13,
+	"name": "Shear Nova",
+	"range": 0,
+	"skill": "arendeth_baromancy",
+	"slots": {
+		"offensive": 2,
+		"utility": 1
+	},
+	"target": "aoe_self",
+	"effects_keys": {
+		"stacker": "arendeth_baromancy_shear"
+	}
+}

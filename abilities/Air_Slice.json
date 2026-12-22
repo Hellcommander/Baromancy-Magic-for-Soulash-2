@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 4
 	},
-	"description": "A thin pressure blade. Deals ::damage ::damage_type damage, inflicts 1 stack of bleed per 5 damage, and applies Momentum and Shear.",
+	"description": "A thin pressure blade. Deals ::damage ::damage_type damage, inflicts 1 Bleed per 5 damage, and applies 1 Shear stack. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [

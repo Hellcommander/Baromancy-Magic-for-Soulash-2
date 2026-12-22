@@ -3,16 +3,11 @@
 		"id": "arendeth_baromancy_momentum",
 		"name": "Momentum",
 		"image": 0,
-		"effects": [
-			{
-				"effect": "willpower",
-				"value": -1
-			}
-		],
+		"effects": [],
 		"max_stacks": 6,
 		"apply_caster": false,
 		"duration": 8,
-		"description": "Pressure on the target. -1 willpower per stack, up to 6. Lasts 8 turns if not refreshed."
+		"description": "Each stack makes the target take 5% more collision damage from ability knockback with the Soulash Extender's MagicScaling plugin active. Stacks up to 6 for a 30% bonus. Lasts 8 turns and refreshes when reapplied."
 	},
 	{
 		"id": "arendeth_baromancy_shear",
@@ -27,6 +22,6 @@
 		"max_stacks": 5,
 		"apply_caster": false,
 		"duration": 4,
-		"description": "Turbulent pressure on the target. +0.025 movement time per stack (slower), up to 5. Lasts 4 turns if not refreshed."
+		"description": "Movement debuff. Each stack makes the affected creature take 0.025 turns longer per move, up to 0.125 turns at 5 stacks. Lasts 4 turns and refreshes when reapplied."
 	}
 ]

@@ -1,0 +1,34 @@
+{
+	"animation": "arendeth_baromancy_skybreaker",
+	"cast_time": 1.100000023841858,
+	"cooldown": 20.0,
+	"cost": {
+		"health": 0,
+		"stamina": 16
+	},
+	"description": "Implodes the air around one target for ::damage ::damage_type damage, lowers its ::damage_type resistance, and makes it Vulnerable so it cannot parry or dodge. With the extender's EffectValues plugin active, adds 2 Bleed per Shear stack on the target.",
+	"duration": 0.0,
+	"effects": {
+		"damage": [
+			16,
+			26
+		],
+		"damage_type": "physical",
+		"magic_power_damage": 1.350000023841858,
+		"resistance": -5,
+		"vulnerable": 2
+	},
+	"id": "arendeth_baromancy_skybreaker",
+	"image": 14,
+	"name": "Skybreaker",
+	"range": 5,
+	"skill": "arendeth_baromancy",
+	"slots": {
+		"offensive": 3,
+		"utility": 1
+	},
+	"target": "health",
+	"effects_keys": {
+		"effect_per_stack": "arendeth_baromancy_shear"
+	}
+}

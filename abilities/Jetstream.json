@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 5
 	},
-	"description": "Rush as a pressure jet up to ::range tiles, hitting the first body. Deals ::damage ::damage_type and applies 2 Momentum. Rollback 3 tiles afterwards.",
+	"description": "Rushes up to ::range tiles, deals ::damage ::damage_type damage to the first creature hit, then rolls back 3 tiles. Applies 2 Momentum stacks for 8 turns, adding 10% to knockback collision damage the target takes with MagicScaling active.",
 	"duration": 0.0,
 	"effects": {
 		"charge": 3,

@@ -1,7 +1,7 @@
 {
 	"id": "arendeth_baromancy_form_heart_gale",
 	"name": "Heart of the Gale",
-	"description": "Your body becomes the storm cell. Deals ::damage ::damage_type in ::aoe_range tiles, immobilizes, and applies Shear.",
+	"description": "Deals ::damage ::damage_type damage within ::aoe_range tiles, immobilizes affected creatures, and applies 2 Shear stacks. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
 	"target": "aoe_self",
 	"range": 0,
 	"cast_time": 0.9,

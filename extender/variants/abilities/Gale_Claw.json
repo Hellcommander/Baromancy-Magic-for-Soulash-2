@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 3
 	},
-	"description": "Your wind-body rakes the target. Deals ::damage ::damage_type, inflicts 1 stack of bleed per 3 damage, knocks back ::knockback tile, and applies Shear. Knockback collision damage scales with Magic Power.",
+	"description": "Rakes the target for ::damage ::damage_type damage, inflicts Bleed based on damage dealt, and knocks it back ::knockback tiles. Knockback collision damage scales with Magic Power.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [

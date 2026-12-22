@@ -51,7 +51,7 @@
 			}
 		],
 		"image": 2,
-		"description": "Consume Momentum on the target: +5% damage per stack."
+		"description": "The socketed ability gains 5% damage per Momentum stack on the target. Momentum also increases knockback collision damage the target takes with MagicScaling active."
 	},
 	{
 		"id": "arendeth_baromancy_shear_tick",
@@ -65,7 +65,7 @@
 			}
 		],
 		"image": 8,
-		"description": "The edge nicks. Apply 1 Shear on the socketed hit."
+		"description": "The socketed ability applies 1 Shear stack, making the target take 0.025 turns longer per move for 4 turns."
 	},
 	{
 		"id": "arendeth_baromancy_sustained_cell",
@@ -123,7 +123,7 @@
 			}
 		],
 		"image": 9,
-		"description": "The socketed ability applies 1 extra Momentum to the target."
+		"description": "The socketed ability applies one additional stack of the status it already inflicts. An extra stack of Momentum adds another 5% to knockback collision damage the target takes with MagicScaling active."
 	},
 	{
 		"id": "arendeth_baromancy_light_pierce",
@@ -151,7 +151,7 @@
 			}
 		],
 		"image": 5,
-		"description": "Consume Shear stacks on the target: 2 Bleed per stack."
+		"description": "The socketed ability adds 2 Bleed per Shear stack on the target. Shear stacks build up as you slow the target with Baromancy."
 	},
 	{
 		"id": "arendeth_baromancy_overpressure",

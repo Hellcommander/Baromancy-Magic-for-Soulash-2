@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 8
 	},
-	"description": "Spin a 3-tile pressure cell. Deals ::damage ::damage_type, leaves Shear Cells and applies Shear. The cells last for 10 turns they do not block movement but act as cc related summons.",
+	"description": "Deals ::damage ::damage_type damage in the target area, applies 1 Shear stack, and summons Shear Cells that can pull and knock back enemies. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
 	"duration": 4.0,
 	"effects": {
 		"aoe_range": 1,

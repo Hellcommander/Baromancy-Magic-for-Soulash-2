@@ -57,7 +57,7 @@
 		"temporary"
 	],
 	"corpse": [],
-	"description": "A tight pressure cell. ",
+	"description": "A short-lived wind creature summoned by Mini Tornado. It can pull enemies closer, knock them back, and apply Shear to slow their movement.",
 	"fighter": {
 		"attackNames": [
 			"whirl"

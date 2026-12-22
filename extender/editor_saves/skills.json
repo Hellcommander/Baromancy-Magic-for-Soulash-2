@@ -1,0 +1,80 @@
+[
+	{
+		"id": "arendeth_baromancy",
+		"name": "Baromancy",
+		"image": 0,
+		"description": "Control air pressure to cut, push, and pull enemies. Your spells can apply two stacking debuffs.\n\nShear slows movement. Each stack adds 0.025 turns per move for 4 turns, up to 5 stacks. Socket Collapse Shear to add Bleed based on the target's Shear stacks.\n\nMomentum makes targets take 5% more collision damage per stack when an ability knocks them into an obstacle, up to 30% at 6 stacks. Lasts 8 turns. The collision bonus requires the Soulash Extender's MagicScaling plugin in active mode. Socket Unleash Momentum to deal more damage to targets with Momentum.\n\nSummon an Air Elemental, become a Living Gale, or call a Storm Elemental.\n\nTrain at a Gale Collegium, by using abilities, or by walking.\n\nEvery level from 11 onward grants +1 statistic.\n\nLevel 30 grants Baromancy Mastery (+10% all attributes; stacks with other combat-branch masteries).\n\nCraft Baromancy Primer at Adventuring 1 to raise your potential. Craft Baromancy Practice Kit at Adventuring 2 to perform a skill drill.",
+		"combat_skill": true,
+		"exp_sources": [
+			{
+				"id": "ability",
+				"rate": 2
+			},
+			{
+				"id": "walk",
+				"rate": 1
+			}
+		],
+		"stat_points": [
+			11,
+			12,
+			13,
+			14,
+			15,
+			16,
+			17,
+			18,
+			19,
+			20,
+			21,
+			22,
+			23,
+			24,
+			25,
+			26,
+			27,
+			28,
+			29,
+			30,
+			31,
+			32,
+			33,
+			34,
+			35,
+			36,
+			37,
+			38,
+			39,
+			40,
+			41,
+			42,
+			43,
+			44,
+			45,
+			46,
+			47,
+			48,
+			49,
+			50
+		],
+		"difficulty": 2,
+		"starting_gear": [
+			{
+				"first": {
+					"id": "186",
+					"amount": 1
+				}
+			},
+			{
+				"first": {
+					"id": "94",
+					"amount": 1
+				},
+				"second": {
+					"id": "96",
+					"amount": 1
+				}
+			}
+		]
+	}
+]

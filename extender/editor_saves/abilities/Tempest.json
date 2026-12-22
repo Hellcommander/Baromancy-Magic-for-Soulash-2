@@ -1,0 +1,36 @@
+{
+	"animation": "arendeth_baromancy_tempest",
+	"cast_time": 1.0,
+	"cooldown": 22.0,
+	"cost": {
+		"health": 0,
+		"stamina": 14
+	},
+	"description": "Deals ::damage ::damage_type damage within ::aoe_range tiles, makes foes flee in fear, and applies 2 Shear stacks. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
+	"duration": 0.0,
+	"effects": {
+		"aoe_range": 3,
+		"aoe_shape": 1,
+		"damage": [
+			10,
+			16
+		],
+		"damage_type": "physical",
+		"fear": 2,
+		"magic_power_damage": 1.2000000476837158,
+		"stacker_count": 2
+	},
+	"id": "arendeth_baromancy_tempest",
+	"image": 18,
+	"name": "Tempest",
+	"range": 6,
+	"skill": "arendeth_baromancy",
+	"slots": {
+		"offensive": 1,
+		"utility": 1
+	},
+	"target": "aoe_target",
+	"effects_keys": {
+		"stacker": "arendeth_baromancy_shear"
+	}
+}

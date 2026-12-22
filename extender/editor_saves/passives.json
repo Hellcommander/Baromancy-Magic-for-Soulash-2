@@ -1,0 +1,224 @@
+[
+	{
+		"id": "arendeth_baromancy_mastery",
+		"name": "Baromancy Mastery",
+		"image": 0,
+		"effects": [
+			{
+				"effect": "statistic_percent",
+				"value": "strength",
+				"secondary_value": 0.1
+			},
+			{
+				"effect": "statistic_percent",
+				"value": "dexterity",
+				"secondary_value": 0.1
+			},
+			{
+				"effect": "statistic_percent",
+				"value": "endurance",
+				"secondary_value": 0.1
+			},
+			{
+				"effect": "statistic_percent",
+				"value": "intelligence",
+				"secondary_value": 0.1
+			},
+			{
+				"effect": "statistic_percent",
+				"value": "willpower",
+				"secondary_value": 0.1
+			}
+		],
+		"description": "+10% to all attributes. Stacks with other combat-branch masteries."
+	},
+	{
+		"id": "arendeth_baromancy_aerodynamic_flow",
+		"name": "Aerodynamic Flow",
+		"image": 1,
+		"effects": [
+			{
+				"effect": "move_speed",
+				"value": -0.1
+			},
+			{
+				"effect": "movement_stamina",
+				"value": -1.0
+			},
+			{
+				"effect": "on_attack_stack",
+				"value": "arendeth_baromancy_momentum"
+			}
+		],
+		"description": "Your moves take 0.1 turns less and cost 1 less stamina. Your attacks apply Momentum for 8 turns. With MagicScaling active, each stack adds 5% to the target's knockback collision damage, up to 30%."
+	},
+	{
+		"id": "arendeth_baromancy_stormborn_reflexes",
+		"name": "Stormborn Reflexes",
+		"image": 2,
+		"effects": [
+			{
+				"effect": "dodge",
+				"value": 0.1
+			},
+			{
+				"effect": "bonus_attack",
+				"value": 0.05
+			}
+		],
+		"description": "+10% dodge and a 5% chance for an extra attack."
+	},
+	{
+		"id": "arendeth_baromancy_pressure_mastery",
+		"name": "Pressure Mastery",
+		"image": 3,
+		"effects": [
+			{
+				"effect": "bonus_knockback_damage_percent",
+				"value": 0.2
+			}
+		],
+		"description": "+20% damage on knockback collisions."
+	},
+	{
+		"id": "arendeth_baromancy_momentum_overflow",
+		"name": "Momentum Overflow",
+		"image": 4,
+		"effects": [
+			{
+				"effect": "max_stamina",
+				"value": 15
+			},
+			{
+				"effect": "stamina_on_stack_consume",
+				"value": "arendeth_baromancy_momentum",
+				"secondary_value": 3
+			}
+		],
+		"description": "+15 max stamina. Consuming Momentum restores 3 stamina."
+	},
+	{
+		"id": "arendeth_baromancy_turbulence_field",
+		"name": "Turbulence Field",
+		"image": 5,
+		"effects": [
+			{
+				"effect": "slow_on_hit",
+				"value": 0.1
+			}
+		],
+		"description": "With the Soulash Extender, attacking makes the target take 0.1 turns longer per move for 2 turns."
+	},
+	{
+		"id": "arendeth_baromancy_shear_reflex",
+		"name": "Shear Reflex",
+		"image": 6,
+		"effects": [
+			{
+				"effect": "dodge",
+				"value": 0.05
+			},
+			{
+				"effect": "on_dodge_apply_stack",
+				"value": "arendeth_baromancy_shear"
+			}
+		],
+		"description": "+5% dodge. With the Soulash Extender, dodging applies 1 Shear stack to the attacker, increasing its move time by 0.025 turns for 4 turns."
+	},
+	{
+		"id": "arendeth_baromancy_pressure_pulse",
+		"name": "Pressure Pulse",
+		"image": 7,
+		"effects": [
+			{
+				"effect": "on_hit_knockback",
+				"value": 1
+			}
+		],
+		"description": "With the Soulash Extender, attacking knocks the target back 1 tile."
+	},
+	{
+		"id": "arendeth_baromancy_gale_instinct",
+		"name": "Gale Instinct",
+		"image": 8,
+		"effects": [
+			{
+				"effect": "cast_time_percent",
+				"value": -0.1
+			}
+		],
+		"description": "Casting is 10% faster."
+	},
+	{
+		"id": "arendeth_baromancy_shear_barrier",
+		"name": "Shear Barrier",
+		"image": 9,
+		"effects": [
+			{
+				"effect": "damage_reduction_percent",
+				"value": 0.05
+			},
+			{
+				"effect": "on_hit_apply_stack",
+				"value": "arendeth_baromancy_shear"
+			}
+		],
+		"description": "Reduces incoming damage by 5%. With the Soulash Extender, taking damage applies 1 Shear stack to the attacker, increasing its move time by 0.025 turns for 4 turns."
+	},
+	{
+		"id": "arendeth_baromancy_cyclone_heart",
+		"name": "Cyclone Heart",
+		"image": 10,
+		"effects": [
+			{
+				"effect": "bonus_attack",
+				"value": 0.05
+			},
+			{
+				"effect": "move_speed",
+				"value": -0.05
+			}
+		],
+		"description": "5% chance for an extra attack and you move 0.05 turn quicker."
+	},
+	{
+		"id": "arendeth_baromancy_draft_shield",
+		"name": "Draft Shield",
+		"image": 11,
+		"effects": [
+			{
+				"effect": "block",
+				"value": 0.05
+			}
+		],
+		"description": "+5% chance to block."
+	},
+	{
+		"id": "arendeth_baromancy_shear_resonance",
+		"name": "Shear Resonance",
+		"image": 12,
+		"effects": [
+			{
+				"effect": "effect_per_stack",
+				"value": "arendeth_baromancy_shear",
+				"secondary_value": "damage_bonus_percent",
+				"third_value": 0.02
+			}
+		],
+		"description": "Your hits deal 2% more damage per Shear stack on the target. Shear slows the target's movement and stacks up to 5 times."
+	},
+	{
+		"id": "arendeth_baromancy_momentum_surge",
+		"name": "Momentum Surge",
+		"image": 13,
+		"effects": [
+			{
+				"effect": "effect_per_stack",
+				"value": "arendeth_baromancy_momentum",
+				"secondary_value": "move_speed",
+				"third_value": -0.02
+			}
+		],
+		"description": "Every Momentum stack on you makes you move 0.02 turn quicker."
+	}
+]

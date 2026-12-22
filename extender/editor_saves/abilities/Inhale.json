@@ -1,0 +1,34 @@
+{
+	"animation": "arendeth_baromancy_cyclone_grip",
+	"cast_time": 0.4000000059604645,
+	"cooldown": 7.0,
+	"cost": {
+		"health": 0,
+		"stamina": 5
+	},
+	"description": "Pulls the target 3 tiles toward you, deals ::damage ::damage_type damage, and applies 1 Shear stack. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
+	"duration": 0.0,
+	"effects": {
+		"damage": [
+			3,
+			7
+		],
+		"damage_type": "physical",
+		"magic_power_damage": 0.8500000238418579,
+		"pull_target": 3,
+		"stacker_count": 1
+	},
+	"id": "arendeth_baromancy_form_inhale",
+	"image": 10,
+	"name": "Inhale",
+	"range": 6,
+	"skill": "arendeth_baromancy",
+	"slots": {
+		"offensive": 1,
+		"utility": 1
+	},
+	"target": "health",
+	"effects_keys": {
+		"stacker": "arendeth_baromancy_shear"
+	}
+}

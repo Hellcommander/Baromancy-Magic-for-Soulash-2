@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 16
 	},
-	"description": "Implode the air on one target. Deals ::damage ::damage_type, shreds ::damage_type resistance, and applies Vulnerable (cannot parry or dodge). Applies its effect per stack of shear.",
+	"description": "Implodes the air around one target for ::damage ::damage_type damage, lowers its ::damage_type resistance, and makes it Vulnerable so it cannot parry or dodge. With the extender's EffectValues plugin active, adds 2 Bleed per Shear stack on the target.",
 	"duration": 0.0,
 	"effects": {
 		"damage": [
@@ -14,7 +14,6 @@
 			26
 		],
 		"damage_type": "physical",
-		"effect_per_stack": "arendeth_baromancy_shear",
 		"magic_power_damage": 1.350000023841858,
 		"resistance": -5,
 		"vulnerable": 2
@@ -28,5 +27,8 @@
 		"offensive": 3,
 		"utility": 1
 	},
-	"target": "health"
+	"target": "health",
+	"effects_keys": {
+		"effect_per_stack": "arendeth_baromancy_shear"
+	}
 }

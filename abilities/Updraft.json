@@ -1,7 +1,7 @@
 {
 	"id": "arendeth_baromancy_form_updraft",
 	"name": "Updraft",
-	"description": "A rising column hurls everyone in the cell. Deals ::damage ::damage_type, knocks back ::knockback tiles (bonus if they hit a wall), and applies Shear.",
+	"description": "Deals ::damage ::damage_type damage, knocks affected creatures back ::knockback tiles, and applies 1 Shear stack. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
 	"target": "aoe_target",
 	"range": 5,
 	"cast_time": 0.6,

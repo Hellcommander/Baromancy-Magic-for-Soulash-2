@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 6
 	},
-	"description": "Spray a cone of pressure needles. Deals ::damage ::damage_type through the cone and applies Shear.",
+	"description": "Deals ::damage ::damage_type damage through a cone and applies 1 Shear stack. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
 	"duration": 0.0,
 	"effects": {
 		"aoe_break": 2,

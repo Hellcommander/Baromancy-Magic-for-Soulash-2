@@ -1,7 +1,7 @@
 {
 	"id": "arendeth_baromancy_shear_mark",
 	"name": "Shear",
-	"description": "Puts 1 Shear stack on the target.",
+	"description": "Applies 1 Shear stack to the target. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
 	"effects": {
 		"stacker_count": 1
 	},

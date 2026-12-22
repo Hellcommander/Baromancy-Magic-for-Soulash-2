@@ -54,7 +54,7 @@
 						{
 							"chance": 0.2,
 							"entity": "2421",
-							"objective": true,
+							"objective": false,
 							"value": 5000
 						}
 					],
@@ -68,14 +68,15 @@
 							"entities": [
 								"2901"
 							],
-							"placement": "random_spread"
+							"placement": "random_spread",
+							"objective": true
 						},
 						{
 							"amount": [
 								1,
 								1
 							],
-							"chance": 0.5,
+							"chance": 1.0,
 							"entities": [
 								"arendeth_baromancy_Shear_Savant"
 							]

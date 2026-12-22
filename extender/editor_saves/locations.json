@@ -1,0 +1,90 @@
+{
+	"special": [
+		{
+			"algorithm": {
+				"id": "simple_spawn",
+				"parameters": {
+					"road_index": "-1",
+					"size": 2,
+					"starting_z_level": 0,
+					"z_levels": 0
+				}
+			},
+			"biomes": [
+				"low_mountain"
+			],
+			"difficulty": 3,
+			"id": "arendeth_baromancy_howling_barrens",
+			"image": 237,
+			"name": "Howling Barrens",
+			"scenarios": [
+				{
+					"building_maps": [
+						{
+							"count": [
+								10,
+								13
+							],
+							"ids": [
+								"Air_Domain_I",
+								"Air_Domain_II",
+								"Air_Domain_III",
+								"Air_Domain_IV",
+								"Air_DOmain_IX",
+								"Air_Domain_V",
+								"Air_Domain_VI",
+								"Air_Domain_VII",
+								"Air_Domain_VIII",
+								"Air_Domain_X",
+								"Air_Domain_XI",
+								"Air_Domain_XII"
+							],
+							"mode": "one_of",
+							"placement": "carve"
+						}
+					],
+					"internal_name": "Howling Barrens: a Shear Savant studying wild air elementals",
+					"rewards": [
+						{
+							"chance": 1.0,
+							"entity": "2421",
+							"objective": true,
+							"value": 15000
+						},
+						{
+							"chance": 0.2,
+							"entity": "2421",
+							"objective": false,
+							"value": 5000
+						}
+					],
+					"spawns": [
+						{
+							"amount": [
+								2,
+								3
+							],
+							"chance": 1.0,
+							"entities": [
+								"2901"
+							],
+							"placement": "random_spread",
+							"objective": true
+						},
+						{
+							"amount": [
+								1,
+								1
+							],
+							"chance": 1.0,
+							"entities": [
+								"arendeth_baromancy_Shear_Savant"
+							]
+						}
+					],
+					"z_level": 0
+				}
+			]
+		}
+	]
+}

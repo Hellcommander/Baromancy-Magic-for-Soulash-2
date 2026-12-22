@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 7
 	},
-	"description": "Explode outward as a shear ring. Deals ::damage ::damage_type in ::aoe_range tiles, 1 stack of bleed per 5 damage, knocks back ::knockback, and applies Shear. Applies 2 more damage per stack of shear and avoids damaging party members. Knockback collision damage scales with Magic Power.",
+	"description": "Deals ::damage ::damage_type damage within ::aoe_range tiles, inflicts 1 Bleed per 5 damage, knocks foes back ::knockback tiles, and applies 2 Shear stacks. Deals bonus damage based on the target's Shear stacks and spares party members. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks. Knockback collision damage scales with Magic Power.",
 	"duration": 3.0,
 	"effects": {
 		"aoe_range": 3,

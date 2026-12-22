@@ -1,0 +1,32 @@
+{
+	"animation": "arendeth_baromancy_air_slice",
+	"cast_time": 0.30000001192092896,
+	"cooldown": 3.0,
+	"cost": {
+		"health": 0,
+		"stamina": 3
+	},
+	"description": "Rakes the target for ::damage ::damage_type damage, inflicts Bleed based on damage dealt, and knocks it back ::knockback tiles. Knockback collision damage scales with Magic Power.",
+	"duration": 0.0,
+	"effects": {
+		"damage": [
+			4,
+			8
+		],
+		"damage_type": "physical",
+		"magic_power_damage": 1.0,
+		"knockback": 2,
+		"bleed_per_damage": 0.3,
+		"knockback_magic": 1
+	},
+	"id": "arendeth_baromancy_form_gale_claw",
+	"image": 5,
+	"name": "Gale Claw",
+	"range": 2,
+	"skill": "arendeth_baromancy",
+	"slots": {
+		"offensive": 1,
+		"utility": 1
+	},
+	"target": "health"
+}

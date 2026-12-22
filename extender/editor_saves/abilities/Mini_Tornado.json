@@ -1,0 +1,37 @@
+{
+	"animation": "arendeth_baromancy_mini_tornado",
+	"cast_time": 0.800000011920929,
+	"cooldown": 12.0,
+	"cost": {
+		"health": 0,
+		"stamina": 8
+	},
+	"description": "Deals ::damage ::damage_type damage in the target area, applies 1 Shear stack, and summons Shear Cells that can pull and knock back enemies. Shear makes each move take 0.025 turns longer per stack for 4 turns, up to 5 stacks.",
+	"duration": 4.0,
+	"effects": {
+		"aoe_range": 1,
+		"aoe_shape": 1,
+		"damage": [
+			3,
+			6
+		],
+		"damage_type": "physical",
+		"magic_power_damage": 0.800000011920929,
+		"stacker_count": 1,
+		"summon_count": 7
+	},
+	"effects_keys": {
+		"summon": "arendeth_baromancy_shear_cell",
+		"stacker": "arendeth_baromancy_shear"
+	},
+	"id": "arendeth_baromancy_mini_tornado",
+	"image": 12,
+	"name": "Mini Tornado",
+	"range": 5,
+	"skill": "arendeth_baromancy",
+	"slots": {
+		"offensive": 1,
+		"utility": 1
+	},
+	"target": "aoe_tile"
+}
